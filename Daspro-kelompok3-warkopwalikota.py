@@ -1,6 +1,6 @@
 # pembuat fungsi : [Yunita] ([NIM: 266250076])
 # TUGAS          : Fungsi menu & validasi stok (list pararel)
-Ded anggota1_proses_pesanan(kode_menu, nama_menu, kategori_menu, harga_menu, stok_menus):
+def anggota1_proses_pesanan(kode_menu, nama_menu, kategori_menu, harga_menu, stok_menus):
 k_kode, k_nama, k_kat, k_harga, k_qty, k_sub = [],[],[],[],[],[]
 while true:
     print("\n=== DAFTAR MENU WARKOP WALIKOTA ===")
@@ -48,8 +48,22 @@ while true:
             k_qty.append(qty)
             k_sub.append(qty * harga_menu[idx])
           print("pesanan ditambahkan! sisa stok " + nama_menu[idx] + ": " + str(stok_menu[idx]))
-          
+     
        else:
           print ("item dibatalkan.")
-    return k_nama,k_kat, k_harga, k_qty, k_sub      
+    return k_nama,k_kat, k_harga, k_qty, k_sub 
+
          
+# Pembuat Fungsi : [DANYA] ([NIM 266250094])
+# Tugas          :Fungsi Diskon & Biaya Khusus Varia Kelompok 3
+def anggota2_hitung_diskon_biaya(k_nama, k_kat, k_qty, k_sub):
+    subtotal = 0
+    jml_makanan = 0
+    for i in range(len(k_sub)):
+        subtotal += k_sub[i]
+        if k_kat[i] == "makanan":
+            jml_makanan += k_qty[i]
+    diskon_khusus = int(subtotal * 0.12) if len(k_nama) >= 2 else 0
+    biaya_bungkus = jml_makanan * 1500
+    return subtotal, diskon_khusus, biaya_bungkus
+    
