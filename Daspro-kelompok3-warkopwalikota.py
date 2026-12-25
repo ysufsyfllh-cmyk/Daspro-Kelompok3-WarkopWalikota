@@ -1,3 +1,12 @@
+#=====================================================
+# TUGAS AKHIR PROJECT MATA KULIAH DASAR PEMOGRAMAN
+# STUDI KASUS : SISTEM KASIR WARKOP WALIKOTA
+# ANGGOTA 1   : [YUNITA] [NIM 266250067]
+# ANGGOTA 2   : [DANYA] [NIM 266250094]
+# ANGGOTA 3   : [NAZWA VILONA] [NIM 266250083]
+# ANGGOTA 4   : [MOH.YUSUF SAIFULLAH] [NIM 266250077]
+#=====================================================
+
 # pembuat fungsi : [Yunita] ([NIM: 266250076])
 # TUGAS          : Fungsi menu & validasi stok (list pararel)
 def anggota1_proses_pesanan(kode_menu, nama_menu, kategori_menu, harga_menu, stok_menus):
