@@ -77,43 +77,13 @@ def anggota2_hitung_diskon_biaya(k_nama, k_kat, k_qty, k_sub):
     return subtotal, diskon_khusus, biaya_bungkus
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# Pembuat Fungsi :[NAZWA VILONA] ([266250083])
+# Tugas          : Fungsi Validasi String Voucher Kelompok 3
+def anggota3_cek_voucher(kode_voucher, nim_ketua):
+    if len(kode_voucher) != 8 or kode_voucher[2:5] != "WKP" or not kode_voucher[6:8].isdigit():
+        return False
+    return int(kode_voucher[6]) * int(kode_voucher[7]) == int(nim_ketua[-2:])
+    
 
 # PEMBUAT FUNGSI : [MOHAMMAD YUSUF SYAIFULLAH] ([NIM 266250077])
 # TUGAS          : FUNGSI CETAK STRUK, SIMPAN RIWAYAT ('a'), & BACA LAPORAN ('r')
